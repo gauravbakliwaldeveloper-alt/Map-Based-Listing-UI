@@ -1,0 +1,72 @@
+[
+  {
+    "id": "1",
+    "title": "Architectural Forest Cabin",
+    "description": "A minimalist escape nestled in the heart of the evergreen woods.",
+    "price": 250,
+    "rating": 4.9,
+    "location": "Aspen, Colorado",
+    "coords": [
+      39.1911,
+      -106.8175
+    ],
+    "image": "/images/cabin.png",
+    "type": "Entire Cabin"
+  },
+  {
+    "id": "2",
+    "title": "Nuance Infotech",
+    "description": "Best Mobile Application Development Company in Indore",
+    "price": 1,
+    "rating": 5,
+    "location": "Indore, MP, India",
+    "coords": [
+      22.7196,
+      75.8577
+    ],
+    "image": "/images/apartment.png",
+    "type": "Luxury Suite"
+  },
+  {
+    "id": "3",
+    "title": "Sunset Beach Villa",
+    "description": "Modern minimalism meets coastal serenity.",
+    "price": 600,
+    "rating": 5.0,
+    "location": "Malibu, California",
+    "coords": [
+      34.0259,
+      -118.7798
+    ],
+    "image": "/images/villa.png",
+    "type": "Beachfront Villa"
+  },
+  {
+    "id": "4",
+    "title": "Modern Desert Oasis",
+    "description": "A stunning concrete structure in the high desert.",
+    "price": 320,
+    "rating": 4.7,
+    "location": "Joshua Tree, California",
+    "coords": [
+      34.1353,
+      -116.3131
+    ],
+    "image": "/images/cabin.png",
+    "type": "Desert Home"
+  },
+  {
+    "id": "5",
+    "title": "Lakeside Glass House",
+    "description": "Panoramic views of the lake with seamless indoor-outdoor living.",
+    "price": 380,
+    "rating": 4.9,
+    "location": "Lake Tahoe, California",
+    "coords": [
+      39.0968,
+      -120.0324
+    ],
+    "image": "/images/apartment.png",
+    "type": "Glass House"
+  }
+]
